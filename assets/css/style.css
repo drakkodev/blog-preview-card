@@ -1,0 +1,73 @@
+body {
+    background-color: hsl(47, 88%, 63%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    font-family: 'Figtree', sans-serif;
+}
+
+.blog-card{
+    width: 320px;
+    background-color: hsl(0, 0%, 100%);
+    border-radius: 15px;
+    box-shadow: 8px 8px 2px rgb(0,0,0,1);
+    padding: 20px;
+    text-align: left;
+    border-top: 1px solid black;
+    border-left: 1px solid black;
+}
+
+.blog-card span{
+    background-color:hsl(47, 88%, 63%);
+    padding: 5px;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.blog-card h1{
+    font-size: 22px;
+    color: hsl(0, 0%, 7%);
+    font-weight: 800;
+}
+
+.blog-card h1:hover{
+        color: hsl(47, 88%, 63%);
+        cursor: pointer;
+        transition: color 0.3s ease;
+}
+
+.article-img{
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 5px;
+}
+
+.text1{
+    font-size: 16px;
+    color: hsl(0, 0%, 42%);
+    font-weight: 500; 
+    line-height: 1.5;   
+}
+
+.autor-info{
+    display: flex;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.autor-img{
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    margin-right: 12px;
+}
+
+.autor-name{
+    font-weight: 800;
+    font-size: 16px;
+    color: hsl(0, 0%, 7%);
+    margin: 0;
+}
